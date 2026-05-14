@@ -1,0 +1,12 @@
+{
+  "01_clusters_95pct": 868790,
+  "02_total_em_entries": 33269,
+  "03_xray_hi_res_entries": 159947,
+  "04_raw_pairs_cluster_match": 954683,
+  "05_pairs_after_resolution_filter": 2932,
+  "04_pairs_input_to_bfactor_filter": 2932,
+  "05_em_structures_downloaded": 1002,
+  "06_em_passed_bfactor_filter": 844,
+  "07_em_rejected_bfactor": 158,
+  "08_pairs_after_bfactor_filter": 2479
+}

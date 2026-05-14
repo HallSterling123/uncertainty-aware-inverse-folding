@@ -1,0 +1,30 @@
+# Downloaded structure files (5.6 GB)
+data/structures/
+
+# ProteinMPNN cloned repo (215 MB) — see README for install instructions
+ProteinMPNN/
+
+# Large computed outputs — regenerate with the scripts
+results/predictions/
+results/recovery/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
